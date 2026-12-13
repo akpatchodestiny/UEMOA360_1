@@ -1,0 +1,39 @@
+UEMOA 360, tableau de bord interactif (Groupe 2, ISE ENEAM)
+============================================================
+
+1. INSTALLATION (une seule fois)
+   Ouvrir "Anaconda Prompt" et taper :
+       pip install -U streamlit seaborn plotly
+   (Streamlit sert d'enveloppe web ; les graphiques sont dessinés par Seaborn, sauf l'onglet bonus
+   "Interactif (Plotly)" qui utilise Plotly. Sans Plotly, cet onglet affiche juste un message.)
+
+2. PRÉPARATION
+   Copier votre fichier  base_uemoa_2002_2023.csv  dans ce dossier, à côté de app.py.
+   (Sinon l'application propose de le téléverser à l'ouverture.)
+
+3. LANCEMENT
+   Option A : double clic sur  lancer_dashboard.bat
+   Option B : dans Anaconda Prompt
+       cd chemin\vers\UEMOA360
+       python -m streamlit run app.py
+   Le navigateur s'ouvre tout seul (adresse http://localhost:8501).
+   Pour arrêter : fermer la fenêtre noire, ou Ctrl + C dedans.
+
+4. LES FICHIERS
+   app.py          l'interface : pages, boutons, filtres, commentaires
+   graphiques.py   tous les graphiques Seaborn (à montrer le jour de la présentation)
+   analyses.py     calculs et lectures automatiques
+   donnees.py      constantes, lecture et contrôle de la base
+   rapport.py      fabrication du rapport HTML
+   assets/         logo ISE et sa version filigrane
+   .streamlit/     thème orange
+   Vos commentaires sont enregistrés dans  commentaires_uemoa360.json  (créé automatiquement).
+
+5. LE JOUR DE LA PRÉSENTATION
+   Lancer le dashboard AVANT de passer devant la classe et vérifier chaque onglet.
+   Parcours conseillé (5 minutes) : Accueil, Tableau de bord (Trajectoires, animation de Richesse et santé,
+   Profils), ouvrir "Sous le capot" pour montrer le code Seaborn, Fiche pays, puis Rapport et exports.
+
+6. PRÉCAUTIONS
+   Les lectures automatiques décrivent les données affichées : pas de prévision, pas de causalité.
+   Avec 8 pays, le rattrapage est indicatif. Les profils sont relatifs aux pays sélectionnés.
